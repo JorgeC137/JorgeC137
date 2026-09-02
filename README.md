@@ -1,16 +1,32 @@
-## Hi there 👋
+# ¡Hola! Soy Jorge Carrillo 👋
 
-<!--
-**JorgeC137/JorgeC137** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Técnico laboral en Mantenimiento y Conectividad de Equipos de Cómputo, 
+actualmente en formación y con experiencia práctica en soporte IT, 
+administración de sistemas y despliegue de software bajo normativa 
+de seguridad ISO 27001.
 
-Here are some ideas to get you started:
+## 🛠️ Habilidades técnicas
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Sistemas operativos**: Linux (Ubuntu, WSL2), configuración de entorno (Zsh, pyenv, entornos virtuales)
+- **Lenguajes**: Python (fundamentos y programación orientada a objetos)
+- **Control de versiones**: Git y GitHub
+- **Mantenimiento de hardware**: diagnóstico, limpieza, mantenimiento preventivo y correctivo
+- **Seguridad**: despliegue de software de seguridad endpoint bajo estándares ISO 27001
+
+## 📚 Formación adicional
+
+- Configuración y entorno en Linux — Platzi
+- Git y GitHub — Platzi
+- Fundamentos de Python — Platzi
+- Python orientado a objetos — Platzi
+- Claude 101 — Anthropic Academy
+
+## 📂 Proyectos destacados
+
+- 🔧 [linux-dev-environment](https://github.com/JorgeC137/linux-dev-environment) — Configuración de mi entorno de desarrollo Linux
+- ☕ [Maquina-de-cafe](https://github.com/JorgeC137/Maquina-de-cafe) — Proyecto final del curso de Python
+- 📚 [Biblioteca](https://github.com/JorgeC137/Biblioteca) — Proyecto de Python orientado a objetos
+- 🐍 [Fundamentos-Python-Platzi](https://github.com/JorgeC137/Fundamentos-Python-Platzi) — Ejercicios del curso de Python
+- 🌐 [primer-pagina](https://github.com/JorgeC137/primer-pagina) — Primer proyecto web (HTML, CSS, PHP)
+
+📍 Bogotá, Colombia
