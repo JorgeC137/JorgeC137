@@ -7,11 +7,20 @@ de seguridad ISO 27001.
 
 ## 🛠️ Habilidades técnicas
 
-- **Sistemas operativos**: Linux (Ubuntu, WSL2), configuración de entorno (Zsh, pyenv, entornos virtuales)
+- **Sistemas operativos**: Linux (Ubuntu, WSL2), Windows, macOS — 
+  configuración de entorno (Zsh, pyenv, entornos virtuales)
 - **Lenguajes**: Python (fundamentos y programación orientada a objetos)
 - **Control de versiones**: Git y GitHub
-- **Mantenimiento de hardware**: diagnóstico, limpieza, mantenimiento preventivo y correctivo
-- **Seguridad**: despliegue de software de seguridad endpoint bajo estándares ISO 27001
+- **Mantenimiento de hardware**: diagnóstico, limpieza, mantenimiento 
+  preventivo y correctivo
+- **Seguridad y monitoreo (ISO 27001)**:
+  - Despliegue y configuración de **Wazuh** (SIEM/XDR)
+  - Edición de reglas de monitoreo en `ossec.conf`
+  - Implementación de **osquery** para inspección de estado de sistema
+  - Configuración de **Sysmon** en entornos Windows
+  - Gestión de dispositivos multiplataforma vía **Microsoft Intune** 
+    (Windows, macOS, Linux/Ubuntu)
+  - Despliegue de soluciones antivirus corporativas
 
 ## 📚 Formación adicional
 
