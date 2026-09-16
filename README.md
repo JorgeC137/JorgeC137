@@ -22,6 +22,11 @@ de seguridad ISO 27001.
   - Gestión de dispositivos multiplataforma vía **Microsoft Intune** 
     (Windows, macOS, Linux/Ubuntu)
   - Despliegue de soluciones antivirus corporativas
+  **Documentación y gestión del conocimiento**: auditoría y mantenimiento
+  de documentación técnica interna (Confluence) — detección y corrección
+  de enlaces rotos, contenido duplicado e inconsistencias, identificación
+  de riesgos de seguridad en documentación (credenciales expuestas);
+  control de versiones y changelog formal de cada actualización
 
 ## 📚 Formación adicional
 
