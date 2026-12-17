@@ -22,7 +22,7 @@ de seguridad ISO 27001.
   - Gestión de dispositivos multiplataforma vía **Microsoft Intune** 
     (Windows, macOS, Linux/Ubuntu)
   - Despliegue de soluciones antivirus corporativas
-  **Documentación y gestión del conocimiento**: auditoría y mantenimiento
+  - **Documentación y gestión del conocimiento**: auditoría y mantenimiento
   de documentación técnica interna (Confluence) — detección y corrección
   de enlaces rotos, contenido duplicado e inconsistencias, identificación
   de riesgos de seguridad en documentación (credenciales expuestas);
@@ -35,6 +35,31 @@ de seguridad ISO 27001.
 - Fundamentos de Python — Platzi
 - Python orientado a objetos — Platzi
 - Claude 101 — Anthropic Academy
+
+## 💼 Experiencia práctica
+
+### 🔧 Recuperación de 3 portátiles dados por dañados (dic. 2026)
+
+Por iniciativa propia revisé tres Lenovo ThinkPad E495 que estaban
+reportados como dañados desde antes de mi llegada a la empresa (pantalla
+que se apagaba al cargar la batería o que no daba imagen). Hice mi propio
+diagnóstico y los tres pasaron del listado de equipos dañados al de
+equipos disponibles.
+
+- **Diagnóstico**: el problema no estaba en el circuito de carga, como
+  decía el reporte original, sino en la ranura de memoria RAM; con el
+  módulo en la otra ranura, los equipos superaron pruebas de golpes leves
+  y el diagnóstico UEFI de Lenovo con prueba de estrés
+- **Mantenimiento**: cambio de pasta térmica y limpieza de ventiladores
+- **Software**: instalación limpia de Windows 11 Pro y actualización de
+  BIOS y drivers (Lenovo Vantage y Windows Update)
+- **Solución de fallas**: análisis de pantallazos azules (minidumps) que
+  apuntaban a un driver de audio antiguo, y corrección de un error de
+  driver sin firma verificable (código 52) con el driver oficial de Lenovo
+- **Batería**: revisión de capacidad y ciclos, y configuración del umbral
+  de carga para alargar su vida útil
+- **Documentación**: actualización de la hoja de vida de cada equipo y
+  registro del caso en la base de conocimiento interna
 
 ## 📂 Proyectos destacados
 
